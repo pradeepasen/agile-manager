@@ -94,7 +94,15 @@ router.post('/create-user', auth, async (req, res) => {
         let user = await User.findOne({ email });
         if (user) return res.status(400).json({ msg: 'User already exists' });
 
-        user = new User({ name, email, password, role, team });
+        user = new User({
+            name,
+            email,
+            password,
+            role,
+            team: team || 'General',
+            skills: req.body.skills || [],
+            availability: req.body.availability || 'Available'
+        });
         await user.save();
 
         res.json({ msg: 'User created successfully', user: { id: user.id, name: user.name, email: user.email, role: user.role, team: user.team } });

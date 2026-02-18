@@ -7,6 +7,9 @@ const UserSchema = new mongoose.Schema({
     password: { type: String, required: true },
     role: { type: String, enum: ['manager', 'team_lead', 'team_member'], default: 'manager' },
     team: { type: String, default: 'General' },
+    skills: { type: [String], default: [] },
+    availability: { type: String, enum: ['Available', 'Busy', 'In Meeting', 'Away'], default: 'Available' },
+    workload: { type: Number, default: 0 },
     createdAt: { type: Date, default: Date.now }
 });
 

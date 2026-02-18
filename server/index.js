@@ -6,6 +6,7 @@ import dotenv from 'dotenv';
 // Routes
 import authRoutes from './routes/auth.js';
 import taskRoutes from './routes/tasks.js';
+import teamRoutes from './routes/teams.js';
 
 dotenv.config();
 
@@ -26,6 +27,7 @@ mongoose.connect(db)
 // Use Routes
 app.use('/api/auth', authRoutes);
 app.use('/api/tasks', taskRoutes);
+app.use('/api/teams', teamRoutes);
 
 const PORT = process.env.PORT || 5000;
 

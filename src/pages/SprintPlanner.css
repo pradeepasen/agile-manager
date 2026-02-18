@@ -248,3 +248,146 @@
     font-size: 0.75rem;
     color: var(--text-secondary);
 }
+
+.task-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid var(--border);
+}
+
+.action-buttons {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+.move-btn {
+    border: none;
+    padding: 0.3rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.start-btn {
+    background: #e0f2fe;
+    color: #0369a1;
+}
+
+.start-btn:hover {
+    background: #bae6fd;
+}
+
+.done-btn {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.done-btn:hover {
+    background: #bbf7d0;
+}
+
+.ml-predict-btn {
+    background: linear-gradient(135deg, #6366f1 0%, #a855f7 100%);
+    color: white;
+    border: none;
+    padding: 0.3rem 0.6rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 2px 4px rgba(99, 102, 241, 0.2);
+}
+
+.ml-predict-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 8px rgba(99, 102, 241, 0.3);
+}
+
+.priority-high {
+    color: #ef4444 !important;
+    font-weight: 700;
+}
+
+.priority-medium {
+    color: #f59e0b !important;
+    font-weight: 700;
+}
+
+.priority-low {
+    color: #10b981 !important;
+    font-weight: 700;
+}
+
+/* Modal Form Styles */
+.add-task-form-overlay {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 2rem;
+    border-radius: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 2rem;
+    border: 1px solid var(--border);
+    backdrop-filter: blur(10px);
+}
+
+.add-task-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.form-group label {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--text-secondary);
+}
+
+.form-group input {
+    background: var(--bg-secondary);
+    border: 1px solid var(--border);
+    padding: 0.75rem;
+    border-radius: 0.8rem;
+    color: var(--text-primary);
+    outline: none;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.ai-status {
+    background: var(--bg-secondary);
+    padding: 0.75rem;
+    border-radius: 0.8rem;
+    font-style: italic;
+    color: #818cf8;
+    font-weight: 600;
+    border: 1px dashed #4f46e5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.submit-btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 0.8rem;
+    font-weight: 700;
+    cursor: pointer;
+}
